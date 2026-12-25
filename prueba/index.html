@@ -7,8 +7,9 @@
     <meta name="robots" content="noindex" />
     <title>Steno (prueba de estilos)</title>
     <link rel="icon" href="data:," />
-    <script defer src="./estilos.js"></script>
-    <script type="module" crossorigin src="./app.js"></script>
+    <script defer src="./auto.js?v=2"></script>
+    <script defer src="./estilos.js?v=2"></script>
+    <script type="module" crossorigin src="./app.js?v=2"></script>
     <link rel="stylesheet" crossorigin href="../assets/index-DNVC6D5_.css">
     <style>#barra{gap:8px;padding:0 10px}#barra button{padding:0 12px;font-size:14px;white-space:nowrap}@media (width<=700px){.simulador #panel{bottom:calc(42% + 76px);max-height:44%}}</style>
   </head>
@@ -19,7 +20,7 @@
       <ol>
         <li>Sostén el celular inclinado, como para leer un mensaje, y toca <b>Comenzar</b>.</li>
         <li>Acepta los permisos de cámara, movimiento y ubicación.</li>
-        <li>Apunta al cerro y arrastra la línea hasta que coincida.</li>
+        <li>Apunta al cerro y espera un momento: la línea se ajusta sola. Si no, arrástrala.</li>
       </ol>
       <button id="comenzar" class="principal">Comenzar</button>
       <button id="simular">Probar sin salir (simulador)</button>
@@ -44,6 +45,7 @@
       </div>
 
       <section id="panel" hidden>
+        <label><input id="auto" type="checkbox" style="display:inline;width:auto;margin:0 6px 0 0" />Ajustar la línea sola cuando se vea el cerro</label>
         <label>Papel del dibujo (0% deja ver toda la cámara) <output id="fondo-valor"></output>
           <input id="fondo" type="range" min="0" max="100" step="5" /></label>
         <label>Campo de visión <output id="campo-valor"></output>
@@ -61,7 +63,7 @@
 
       <section id="simulacion">
         <h2>Simulador</h2>
-        <p>El paisaje hace de cerro real. La línea naranja lleva un error de brújula: arrástrala hasta que coincida.</p>
+        <p>El paisaje hace de cerro real. La línea naranja lleva un error de brújula: se corrige sola, o puedes arrastrarla.</p>
         <label>Sitio <select id="sim-sitio"></select></label>
         <div class="par">
           <label>Latitud <input id="sim-lat" type="number" step="0.0001" /></label>
