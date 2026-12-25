@@ -1,0 +1,22 @@
+{
+  "cerca": {
+    "archivo": "cerca.dem",
+    "oeste": -74.16,
+    "norte": 4.84,
+    "columnas": 2160,
+    "filas": 3996,
+    "celda": 9.259259259259259e-05,
+    "base": 0.0,
+    "paso": 0.25
+  },
+  "lejos": {
+    "archivo": "lejos.dem",
+    "oeste": -74.45,
+    "norte": 5.0,
+    "columnas": 1260,
+    "filas": 1170,
+    "celda": 0.0005555555555555556,
+    "base": 0.0,
+    "paso": 0.25
+  }
+}
